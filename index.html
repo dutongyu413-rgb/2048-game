@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048 小游戏</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header class="game-header">
+        <div>
+          <h1>2048</h1>
+          <p>合并数字，挑战 2048！</p>
+        </div>
+
+        <div class="score-area">
+          <div class="score-box">
+            <span>当前分数</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="score-box">
+            <span>最高分</span>
+            <strong id="best-score">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <p>使用键盘方向键移动方块</p>
+        <button id="restart-button" type="button">重新开始</button>
+      </section>
+
+      <section class="board" id="board" aria-label="2048 游戏棋盘"></section>
+
+      <p class="tip">相同数字碰到一起时会合并，并增加分数。</p>
+    </main>
+
+    <div class="game-over hidden" id="game-over">
+      <div class="game-over-card">
+        <p>游戏结束</p>
+        <strong>最终分数：<span id="final-score">0</span></strong>
+        <button id="play-again-button" type="button">再玩一次</button>
+      </div>
+    </div>
+
+    <div class="fireworks hidden" id="fireworks" aria-hidden="true">
+      <div class="fireworks-message">合成 2048！</div>
+    </div>
+
+    <script src="script.js?v=2"></script>
+  </body>
+</html>
